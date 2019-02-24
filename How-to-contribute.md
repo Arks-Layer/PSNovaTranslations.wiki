@@ -46,7 +46,7 @@ There's several different methods to edit the files. Each person prefers a diffe
 こうなると生身の体力は重要だぞ。
 ```
 
-We copy the first sentence from the chatlog. If it's not copy-able, you can [take a screenshot and use some OCR programs to read it for you](https://support.google.com/translate/answer/6142483) (or draw the characters using Google Translate). Now that we have the text, we have to find out what file it's in. 
+To get the text, you can [take a screenshot and use some OCR programs to read it for you](https://support.google.com/translate/answer/6142483) (or draw the characters using Google Translate). Now that we have the text, we have to find out what file it's in. 
 
 On the PSO2 Discord (http://discord.gg/PSO2), we go to the #vita-psnova room and type "~nsearch そうでもないさ。".
 ![](https://i.imgur.com/NySygfo.png)
